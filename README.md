@@ -1320,6 +1320,7 @@ This site is generally concerned with practices that:
 # Related work
 
 * [EFF: Privacy](https://www.eff.org/issues/privacy)
+* [F*ck Data Brokers](https://databrokers.dev/) — open-source local CLI/MCP tool that drafts opt-out and deletion requests for hundreds of brokers; review recipients and requests before sending because it does not verify deletion and contacting a broker may disclose details it did not already hold.
 * [uBlock Origin](https://github.com/gorhill/uBlock#installation)
 * Global Privacy Control: enable in [Firefox](https://blog.mozilla.org/netpolicy/2021/10/28/implementing-global-privacy-control/), [other browsers](https://globalprivacycontrol.org/#download)
 * [UsablePrivacy.org](https://usableprivacy.org/)
